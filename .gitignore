@@ -1,0 +1,8 @@
+# Modelos entrenados (code-only: quedan en local, no en GitHub)
+*.pkl
+
+# Salidas regenerables por los scripts
+figuras_geolabel/
+*.xlsx
+*.docx
+_train_geolabel.err
