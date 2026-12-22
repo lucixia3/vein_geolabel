@@ -6,6 +6,7 @@ authors:
     given-names: "Lucia"
     affiliation: "Institut de Recerca Sant Pau; Universitat Politecnica de Catalunya"
 repository-code: "https://github.com/lucixia3/vein_geolabel"
+license: MIT
 date-released: 2026-12-22
 preferred-citation:
   type: article

@@ -140,3 +140,7 @@ If you use this code, please cite the accompanying article (submitted):
 > Submitted, 2026.
 
 Citation metadata is in `CITATION.cff`.
+
+## License
+
+Released under the MIT License (see `LICENSE`).
