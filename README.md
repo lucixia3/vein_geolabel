@@ -124,3 +124,19 @@ Older/redundant artifacts (previous model versions `geolabel_model_v1/v2.pkl`, t
 legacy PyTorch attempt `best_labelling_model.pth`, the features cache, and already
 generated reports/figures) were archived separately in the original project and are
 **not** included here.
+
+---
+
+## Author and citation
+
+Author: **Lucia Borrego Escobar** (Institut de Recerca Sant Pau / Universitat
+Politecnica de Catalunya).
+
+If you use this code, please cite the accompanying article (submitted):
+
+> Borrego L, Pascual P, Ciuffreda M, Granell E, Giraldo BF, Mata C, Munuera J.
+> Laterality-aware anatomical labeling of the cerebral veins on stroke CT
+> angiography with deep learning and a patient-specific geometric frame.
+> Submitted, 2026.
+
+Citation metadata is in `CITATION.cff`.

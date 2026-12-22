@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "vein_geolabel: laterality-aware anatomical labeling of the cerebral veins"
+authors:
+  - family-names: "Borrego Escobar"
+    given-names: "Lucia"
+    affiliation: "Institut de Recerca Sant Pau; Universitat Politecnica de Catalunya"
+repository-code: "https://github.com/lucixia3/vein_geolabel"
+date-released: 2026-12-22
+preferred-citation:
+  type: article
+  title: "Laterality-aware anatomical labeling of the cerebral veins on stroke CT angiography with deep learning and a patient-specific geometric frame"
+  authors:
+    - family-names: "Borrego"
+      given-names: "Lucia"
+    - family-names: "Pascual"
+      given-names: "Pompeu"
+    - family-names: "Ciuffreda"
+      given-names: "Marco"
+    - family-names: "Granell"
+      given-names: "Esther"
+    - family-names: "Giraldo"
+      given-names: "Beatriz F."
+    - family-names: "Mata"
+      given-names: "Christian"
+    - family-names: "Munuera"
+      given-names: "Josep"
+  status: submitted
+  year: 2026
