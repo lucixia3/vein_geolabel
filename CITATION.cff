@@ -10,7 +10,7 @@ license: MIT
 date-released: 2026-12-22
 preferred-citation:
   type: article
-  title: "Laterality-aware anatomical labeling of the cerebral veins on stroke CT angiography with deep learning and a patient-specific geometric frame"
+  title: "The midline is enough: laterality-aware labeling of the cerebral veins on stroke CT angiography"
   authors:
     - family-names: "Borrego"
       given-names: "Lucia"

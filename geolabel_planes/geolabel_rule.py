@@ -1,6 +1,7 @@
 """Training-free laterality rule: six-class venous mask -> nine laterality-aware labels.
 
-Input : 1 VoG, 2 StS, 3 ICV, 4 BVR, 5 SSS, 6 Other (transverse-sigmoid sinuses and cortical veins)
+Input : 1 VoG, 2 StS, 3 ICV, 4 BVR, 5 SSS, 6 Other (transverse-sigmoid sinuses and cortical veins).
+        7 (inferior sagittal sinus, extra output of the nnU-Net) is accepted but not kept as a class.
 Output: 1-5 unchanged, 6 TrSig-R, 7 TrSig-L, 8 Cort-R, 9 Cort-L
 Side = sign of the distance to a plane fitted (PCA) to the VoG, StS and SSS.
 Sinus vs cortical = height relative to the VoG (default threshold, 4 mm).
@@ -24,6 +25,7 @@ def apply_rule(mask, affine, height_mm=4.0):
     lab = cls.astype(np.int16).copy()
     o = cls == 6
     lab[o] = np.where(sinus[o], np.where(right[o], 6, 7), np.where(right[o], 8, 9))
+    lab[cls == 7] = 0  # inferior sagittal sinus: not one of the nine labels (7 = TrSig-L in the output)
     out = np.zeros(mask.shape, np.int16)
     out[tuple(idx.T)] = lab
     return postprocess(out, mask > 0)

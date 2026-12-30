@@ -57,6 +57,30 @@ component level.
 
 ---
 
+## Segmentation weights (six-class nnU-Net)
+
+The weights of the nnU-Net v2 that produces the six-class input (3D full resolution,
+five folds) can be downloaded from Google Drive:
+
+**[VeINomics_nnUNet6_weights.zip](https://drive.google.com/file/d/1avGsGtXVzpUFClUyioKQua2RVxG6CI6d/view?usp=sharing)** (616 MB)
+
+SHA-256: `265700f11b03ecb90a9c0c594cc9a9ce0e81ea96338e8a53dd77d9d134f10a0d`
+
+Unzip it and run (input images named `<case>_0000.nii.gz`):
+
+```powershell
+nnUNetv2_predict_from_modelfolder -i images -o segments -m Dataset001_CerebralVeins/nnUNetTrainer__nnUNetPlans__3d_fullres -f 0 1 2 3 4
+```
+
+The output follows the input table above, plus label 7 (inferior sagittal sinus), which
+was annotated in only 20 of the 49 training examinations and was not evaluated in the
+article. `geolabel_rule.py` gives those voxels the nearest of the nine labels.
+
+The checkpoints contain only what inference needs. For research use only; not a
+medical device.
+
+---
+
 ## Usage
 
 Run all commands **from the repository root**. The scripts expect the data in
@@ -120,7 +144,8 @@ functions and features.
 ## Artifacts (*code-only* repo)
 
 This repository is **code only**: the trained models and regenerable outputs are
-**not versioned** (see `.gitignore`). They stay on your local disk but do not go to
+**not versioned** (see `.gitignore`). The nnU-Net weights are hosted
+separately (see [Segmentation weights](#segmentation-weights-six-class-nnu-net)). They stay on your local disk but do not go to
 GitHub. To regenerate them, run the commands above.
 
 Versioned files:
@@ -156,8 +181,8 @@ Politecnica de Catalunya).
 If you use this code, please cite the accompanying article (submitted):
 
 > Borrego L, Pascual P, Ciuffreda M, Granell E, Giraldo BF, Mata C, Munuera J.
-> Laterality-aware anatomical labeling of the cerebral veins on stroke CT
-> angiography with deep learning and a patient-specific geometric frame.
+> The midline is enough: laterality-aware labeling of the cerebral veins on
+> stroke CT angiography.
 > Submitted, 2026.
 
 Citation metadata is in `CITATION.cff`.
